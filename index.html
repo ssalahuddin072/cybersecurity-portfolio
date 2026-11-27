@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="theme-color" content="#d8f2ff" />
+  <meta name="description" id="metaDescription" content="Salahuddin Sarkar — web security labs, cybersecurity learning, and Python projects." />
+  <title>Salahuddin Sarkar — Cybersecurity Portfolio</title>
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="topbar">
+    <div class="container nav-inner">
+      <a class="logo" href="#home" aria-label="Go to top"><span class="logo-mark">SS</span><span>Salahuddin <strong>Sarkar</strong></span></a>
+      <nav class="desktop-nav" aria-label="Main navigation">
+        <a href="#about">About</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#case-studies">Security Labs</a><a href="#contact">Contact</a>
+      </nav>
+      <a class="nav-contact" href="#contact">Get in touch <span aria-hidden="true">↗</span></a>
+      <details class="mobile-nav"><summary>Menu</summary><div><a href="#about">About</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#case-studies">Security Labs</a><a href="#contact">Contact</a></div></details>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero container" id="home">
+      <img class="hero-banner" src="assets/skyblue-banner.png" alt="Salahuddin Sarkar — Cybersecurity Enthusiast, Penetration Tester, Web Security, Python Developer. Learn, Protect, Defend." />
+      <div class="hero-under">
+        <div>
+          <span class="eyebrow"><span class="eyebrow-dot"></span> <span id="availability">Open to security learning opportunities</span></span>
+          <h1 id="headline">Web Security, Penetration Testing & Python Projects</h1>
+          <p id="intro" class="lead">I build controlled security labs, investigate vulnerabilities and document evidence-based remediation.</p>
+          <div class="hero-actions">
+            <a class="button button-primary" href="#projects">Explore my projects <span aria-hidden="true">↗</span></a>
+            <a class="button button-outline" href="#contact">Contact me</a>
+          </div>
+        </div>
+        <aside class="hero-side">
+          <div class="avatar" id="avatar" aria-label="Profile initials">SS</div>
+          <div><strong id="heroName">Salahuddin Sarkar</strong><span id="role">Cybersecurity & Web Security Learner</span><small id="location">Saudi Arabia</small></div>
+        </aside>
+      </div>
+    </section>
+
+    <section class="section container" id="about">
+      <div class="section-heading"><span class="section-index">01 / ABOUT</span><h2>Learning by building. <span>Defending by design.</span></h2></div>
+      <div class="about-layout"><p class="about-text" id="aboutText">I practice ethical web security testing in isolated environments, with a focus on recon, vulnerability verification and secure fixes.</p><div class="about-aside"><span>How I work</span><p>Authorized testing · Reproducible evidence · Clear remediation</p><a id="resumeLink" class="inline-link hidden" href="#" target="_blank" rel="noopener noreferrer">View résumé ↗</a></div></div>
+    </section>
+
+    <section class="section section-panel" id="skills">
+      <div class="container"><div class="section-heading"><span class="section-index">02 / EXPERTISE</span><h2>Tools & <span>hands-on skills</span></h2></div><div id="skillsGrid" class="skills-grid"></div></div>
+    </section>
+
+    <section class="section container" id="projects">
+      <div class="section-heading"><span class="section-index">03 / WORK</span><h2>Projects with <span>proof of work</span></h2></div>
+      <p class="section-lead">Selected public projects and documented learning exercises.</p>
+      <div id="projectsGrid" class="projects-grid"></div>
+    </section>
+
+    <section class="section section-panel" id="case-studies"><div class="container">
+      <div class="section-heading"><span class="section-index">04 / SECURITY LABS</span><h2>From discovery <span>to remediation</span></h2></div>
+      <p class="section-lead">Controlled, local educational exercises. Results are scoped to the specific tested applications.</p>
+      <div class="case-grid">
+        <article class="case-card"><div class="case-icon">01</div><h3>SQL Injection · SQLite</h3><p>Manual Boolean-based verification, SQLMap detection, parameterized query remediation and retest.</p><span class="case-tag">SQLMap · SQLi</span></article>
+        <article class="case-card"><div class="case-icon">02</div><h3>SQL Injection · MariaDB</h3><p>Ghauri detection, least-privilege database access, query parameterization and validation.</p><span class="case-tag">Ghauri · MariaDB</span></article>
+        <article class="case-card"><div class="case-icon">03</div><h3>Reflected XSS</h3><p>Dalfox proof-of-concept detection followed by HTML context encoding and before/after testing.</p><span class="case-tag">Dalfox · XSS</span></article>
+      </div>
+      <p class="scope-note">Security note: demonstrations use intentionally vulnerable localhost labs, not production systems.</p>
+    </div></section>
+
+    <section class="section container" id="contact">
+      <div class="contact-card"><div><span class="section-index">05 / CONTACT</span><h2>Have a project<br/><span>in mind?</span></h2><p>Interested in collaborating on authorized security assessment, a Python tool or a technical project? Get in touch.</p></div><div class="contact-actions"><a class="button button-primary" id="emailLink" href="mailto:ssalahuddin072@gmail.com">Email me ↗</a><a class="button button-outline" id="githubLink" href="https://github.com/ssalahuddin072" target="_blank" rel="noopener noreferrer">GitHub ↗</a><a class="button button-outline hidden" id="linkedinLink" href="#" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a></div></div>
+    </section>
+  </main>
+  <footer class="footer container"><span>© <span id="year"></span> <span id="footerName">Salahuddin Sarkar</span></span><span>Learn • Protect • Defend</span></footer>
+  <div id="contentStatus" class="sr-only" aria-live="polite"></div>
+  <script src="js/config.js"></script><script src="js/content.js"></script><script src="js/client.js"></script><script defer src="js/site.js"></script>
+</body>
+</html>

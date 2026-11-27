@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" /><meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="robots" content="noindex,nofollow" />
+  <title>Portfolio Content Manager — Salahuddin Sarkar</title>
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body class="admin-body">
+  <header class="admin-top"><a class="logo" href="index.html"><span class="logo-mark">SS</span><span>Portfolio <strong>Admin</strong></span></a><a class="inline-link" href="index.html" target="_blank" rel="noopener noreferrer">View live site ↗</a></header>
+  <main class="admin-shell">
+    <div class="admin-heading"><div><span class="section-index">PRIVATE CONTENT MANAGER</span><h1>Edit your portfolio</h1><p>Save your changes, then refresh the public portfolio to see them.</p></div><button id="signOut" class="button button-outline hidden" type="button">Sign out</button></div>
+    <div id="setupNotice" class="notice hidden" role="alert"><strong>Setup required</strong><p>Open <code>js/config.js</code> and add your Supabase Project URL and Publishable Key. Then run <code>supabase/schema.sql</code>, create your login user and authorize the user ID.</p></div>
+    <div id="flash" class="notice hidden" role="status" aria-live="polite"></div>
+    <section id="loginView" class="admin-card hidden">
+      <h2>Administrator sign in</h2><p>Only an account listed in <code>portfolio_admins</code> can save changes.</p>
+      <form id="loginForm" class="admin-form">
+        <label>Email <input id="loginEmail" type="email" autocomplete="username" required placeholder="your@email.com" /></label>
+        <label>Password <input id="loginPassword" type="password" autocomplete="current-password" required minlength="6" /></label>
+        <button class="button button-primary" id="loginButton" type="submit">Sign in securely</button>
+      </form>
+    </section>
+    <section id="editorView" class="hidden">
+      <form id="contentForm" class="editor-layout">
+        <div class="editor-main">
+          <section class="admin-card"><h2>01 · Profile & hero</h2><div class="form-grid">
+            <label>Full name<input name="name" required maxlength="90" /></label>
+            <label>Professional role<input name="role" required maxlength="130" /></label>
+            <label class="wide">Headline<input name="headline" required maxlength="150" /></label>
+            <label class="wide">Introduction<textarea name="intro" rows="3" maxlength="650" required></textarea></label>
+            <label class="wide">About me<textarea name="about" rows="6" maxlength="2400" required></textarea></label>
+            <label>Location<input name="location" maxlength="100" /></label>
+            <label>Availability text<input name="availability" maxlength="110" /></label>
+            <label class="wide">Profile photo URL (optional; HTTPS)<input name="photoUrl" type="url" placeholder="https://.../photo.jpg" /></label>
+          </div></section>
+          <section class="admin-card"><div class="section-title-row"><h2>02 · Skills</h2><button id="addSkill" type="button" class="small-button">+ Add skill</button></div><div id="skillsEditor" class="dynamic-list"></div></section>
+          <section class="admin-card"><div class="section-title-row"><h2>03 · Projects</h2><button id="addProject" type="button" class="small-button">+ Add project</button></div><div id="projectsEditor" class="dynamic-list"></div></section>
+          <section class="admin-card"><h2>04 · Contact & links</h2><div class="form-grid">
+            <label>Email<input name="email" type="email" required /></label>
+            <label>GitHub URL<input name="githubUrl" type="url" required /></label>
+            <label class="wide">LinkedIn URL (optional)<input name="linkedinUrl" type="url" placeholder="https://www.linkedin.com/in/..." /></label>
+            <label class="wide">Résumé/CV URL (optional)<input name="resumeUrl" type="url" placeholder="https://.../resume.pdf" /></label>
+          </div></section>
+        </div>
+        <aside class="editor-side"><div class="admin-card sticky-card"><span class="section-index">PUBLISH CHANGES</span><h3>One click to update</h3><p>All content is stored in Supabase. The public website reads the latest saved version.</p><button id="saveButton" class="button button-primary full" type="submit">Save & publish changes</button><a class="button button-outline full" href="index.html" target="_blank" rel="noopener noreferrer">Open public portfolio ↗</a><small id="lastUpdated">Not loaded</small></div></aside>
+      </form>
+    </section>
+  </main>
+  <script src="js/config.js"></script><script src="js/content.js"></script><script src="js/client.js"></script><script defer src="js/admin.js"></script>
+</body>
+</html>
