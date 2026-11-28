@@ -32,6 +32,54 @@
       if(url){const a=node('a','project-link','Explore project ↗');a.href=url;a.target='_blank';a.rel='noopener noreferrer';card.append(a);}
       projects.append(card);
     });
+    
+    // Render Security Labs dynamically
+    const labsGrid = $('caseStudiesGrid');
+
+    if (labsGrid) {
+      labsGrid.replaceChildren();
+
+      const labs = Array.isArray(d.caseStudies)
+        ? d.caseStudies
+        : (defaults.caseStudies || []);
+
+      labs.slice(0, 12).forEach((item, i) => {
+        const card = node('article', 'case-card');
+
+        card.append(
+          node('div', 'case-icon', String(i + 1).padStart(2, '0'))
+        );
+
+        card.append(
+          node('h3', '', String(item.title || '')),
+          node('p', '', String(item.description || ''))
+        );
+
+        if (item.tag) {
+          card.append(
+            node('span', 'case-tag', String(item.tag))
+          );
+        }
+
+        if (item.scope) {
+          card.append(
+            node('small', 'case-scope', String(item.scope))
+          );
+        }
+
+        const url = window.PortfolioDB.safeUrl(item.url);
+
+        if (url) {
+          const link = node('a', 'project-link', 'View report ↗');
+          link.href = url;
+          link.target = '_blank';
+          link.rel = 'noopener noreferrer';
+          card.append(link);
+        }
+
+        labsGrid.append(card);
+      });
+    }
   }
   async function loadContent() {
     if(!window.PortfolioDB.isConfigured())return;
