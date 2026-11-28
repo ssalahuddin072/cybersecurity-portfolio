@@ -24,5 +24,30 @@ window.DEFAULT_PORTFOLIO = {
   projects: [
     { title: "Web Reconnaissance Learning Lab", description: "A documented learning lab covering DNS and endpoint reconnaissance, SQL injection and XSS detection, remediation, and retesting.", tags: ["Python", "Web Recon", "SQLi", "XSS"], url: "https://github.com/ssalahuddin072/web-reconnaissance-learning-lab" },
     { title: "Deep Duplicate File Finder & Manager", description: "Python Tkinter application for recursive duplicate scanning, SHA-256 verification, filename search and file management.", tags: ["Python", "Tkinter", "SHA-256"], url: "https://github.com/ssalahuddin072/deep-duplicate-file-finder" }
+
+  ],
+  caseStudies: [
+    {
+      title: "SQL Injection · SQLite",
+      description: "Manual Boolean-based verification, SQLMap detection, parameterized query remediation and retest.",
+      tag: "SQLMap · SQLite",
+      scope: "Controlled Local Lab",
+      url: ""
+    },
+    {
+      title: "SQL Injection · MariaDB",
+      description: "Ghauri detection, least-privilege database access, query parameterization and validation.",
+      tag: "Ghauri · MariaDB",
+      scope: "Controlled Local Lab",
+      url: ""
+    },
+    {
+      title: "Reflected XSS",
+      description: "Dalfox proof-of-concept detection followed by HTML context encoding and before/after testing.",
+      tag: "Dalfox · XSS",
+      scope: "Controlled Local Lab",
+      url: ""
+    }
   ]
 };
+
