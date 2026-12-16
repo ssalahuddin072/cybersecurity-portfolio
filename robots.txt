@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+Disallow: /admin.html
+
+Sitemap: https://ssalahuddin072.github.io/cybersecurity-portfolio/sitemap.xml

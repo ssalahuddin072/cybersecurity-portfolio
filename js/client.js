@@ -13,7 +13,7 @@ window.PortfolioDB = (() => {
     if (sdkLoading) return sdkLoading;
     sdkLoading = new Promise((resolve, reject) => {
       const script = document.createElement('script');
-      script.src = 'https://unpkg.com/@supabase/supabase-js@2';
+      script.src = 'js/vendor/supabase.js';
       script.onload = () => window.supabase?.createClient ? resolve() : reject(new Error('Invalid Supabase client response'));
       script.onerror = () => reject(new Error('Supabase library unavailable. Check your connection.'));
       document.head.append(script);

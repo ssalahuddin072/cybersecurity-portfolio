@@ -2,6 +2,7 @@
 <html lang="en">
 <head>
   <meta charset="utf-8" /><meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: https:; font-src 'self'; connect-src 'self' https://*.supabase.co; object-src 'none'; base-uri 'self'; form-action 'self'" />
   <meta name="robots" content="noindex,nofollow" />
   <title>Portfolio Content Manager — Salahuddin Sarkar</title>
   <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
@@ -20,6 +21,7 @@
         <label>Password <input id="loginPassword" type="password" autocomplete="current-password" required minlength="6" /></label>
         <button class="button button-primary" id="loginButton" type="submit">Sign in securely</button>
       </form>
+      <p class="admin-help">Forgot your password, or is the admin panel showing old content? Check the Supabase dashboard first — free projects pause after inactivity and can be restored there. Passwords are managed under <strong>Authentication → Users</strong>.</p>
     </section>
     <section id="editorView" class="hidden">
       <form id="contentForm" class="editor-layout">

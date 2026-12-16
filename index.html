@@ -3,17 +3,51 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: https:; font-src 'self'; connect-src 'self' https://*.supabase.co; object-src 'none'; base-uri 'self'; form-action 'self'" />
   <meta name="theme-color" content="#d8f2ff" />
-  <meta name="description" id="metaDescription" content="Salahuddin Sarkar — web security labs, cybersecurity learning, and Python projects." />
   <title>Salahuddin Sarkar — Cybersecurity Portfolio</title>
+  <meta name="description" id="metaDescription" content="Salahuddin Sarkar — web security, penetration testing, WordPress hardening and Python automation." />
+  <meta name="author" content="Salahuddin Sarkar" />
+  <meta name="robots" content="index,follow" />
+  <link rel="canonical" href="https://ssalahuddin072.github.io/cybersecurity-portfolio/" />
+
+  <!-- Open Graph / social previews -->
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Salahuddin Sarkar — Cybersecurity Portfolio" />
+  <meta property="og:title" id="ogTitle" content="Salahuddin Sarkar — Cybersecurity Portfolio" />
+  <meta property="og:description" id="ogDescription" content="Web security, penetration testing, WordPress hardening and evidence-based remediation." />
+  <meta property="og:url" content="https://ssalahuddin072.github.io/cybersecurity-portfolio/" />
+  <meta property="og:image" content="https://ssalahuddin072.github.io/cybersecurity-portfolio/assets/og-card.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="Salahuddin Sarkar — Web Security, Penetration Testing and WordPress Hardening" />
+  <meta property="og:locale" content="en_US" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" id="twitterTitle" content="Salahuddin Sarkar — Cybersecurity Portfolio" />
+  <meta name="twitter:description" id="twitterDescription" content="Web security, penetration testing, WordPress hardening and evidence-based remediation." />
+  <meta name="twitter:image" content="https://ssalahuddin072.github.io/cybersecurity-portfolio/assets/og-card.png" />
+
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
   <link rel="stylesheet" href="css/styles.css" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Salahuddin Sarkar",
+    "url": "https://ssalahuddin072.github.io/cybersecurity-portfolio/",
+    "image": "https://github.com/ssalahuddin072.png",
+    "jobTitle": "Cybersecurity & WordPress Security Specialist",
+    "description": "Web security, penetration testing, WordPress hardening and Python automation.",
+    "knowsAbout": ["Web Security", "Penetration Testing", "WordPress Hardening", "Vulnerability Remediation", "Python"],
+    "sameAs": ["https://github.com/ssalahuddin072"]
+  }
+  </script>
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
   <header class="topbar">
     <div class="container nav-inner">
-      <a class="logo" href="#home" aria-label="Go to top"><span class="logo-mark">SS</span><span>Salahuddin <strong>Sarkar</strong></span></a>
+      <a class="logo" href="#home"><span class="logo-mark">SS</span><span>Salahuddin <strong>Sarkar</strong></span></a>
       <nav class="desktop-nav" aria-label="Main navigation">
         <a href="#about">About</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#case-studies">Security Labs</a><a href="#contact">Contact</a>
       </nav>
@@ -24,31 +58,112 @@
 
   <main id="main">
     <section class="hero container" id="home">
-      <img class="hero-banner" src="assets/skyblue-banner.png" alt="Salahuddin Sarkar — Cybersecurity Enthusiast, Penetration Tester, Web Security, Python Developer. Learn, Protect, Defend." />
+      <div class="hero-banner" aria-hidden="true">
+        <svg viewBox="0 0 1140 300" role="presentation" focusable="false" xmlns="http://www.w3.org/2000/svg">
+          <defs>
+            <linearGradient id="skyBg" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0" stop-color="#e9f8ff"/><stop offset=".55" stop-color="#bde6ff"/><stop offset="1" stop-color="#e2f4ff"/>
+            </linearGradient>
+            <linearGradient id="shieldG" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0" stop-color="#0e91d8"/><stop offset="1" stop-color="#063a6b"/>
+            </linearGradient>
+            <linearGradient id="waveA" x1="0" y1="0" x2="1" y2="0">
+              <stop offset="0" stop-color="#9dd9fb" stop-opacity=".65"/><stop offset="1" stop-color="#7cc9f7" stop-opacity=".35"/>
+            </linearGradient>
+            <radialGradient id="glow" cx=".5" cy=".5" r=".5">
+              <stop offset="0" stop-color="#ffffff" stop-opacity=".9"/><stop offset="1" stop-color="#ffffff" stop-opacity="0"/>
+            </radialGradient>
+          </defs>
+          <rect width="1140" height="300" fill="url(#skyBg)"/>
+          <circle cx="570" cy="150" r="220" fill="url(#glow)"/>
+          <circle cx="110" cy="60" r="64" fill="#ffffff" opacity=".35"/>
+          <circle cx="1050" cy="240" r="88" fill="#8fd3fb" opacity=".28"/>
+          <path d="M0 238 C 190 200 320 268 570 246 C 800 226 950 270 1140 232 L1140 300 L0 300 Z" fill="url(#waveA)"/>
+          <path d="M0 264 C 220 236 400 286 640 262 C 850 242 1010 284 1140 256 L1140 300 L0 300 Z" fill="#9ad8fb" opacity=".45"/>
+
+          <!-- left: network nodes -->
+          <g stroke="#1b86c5" stroke-width="2" opacity=".75" fill="none">
+            <path d="M96 104 L168 68 L236 104 L300 150"/><path d="M96 104 L150 156 L214 198 L300 150"/><path d="M150 156 L236 104"/><path d="M214 198 L236 104"/>
+          </g>
+          <g fill="#0b7fc7">
+            <circle cx="96" cy="104" r="8"/><circle cx="168" cy="68" r="7"/><circle cx="150" cy="156" r="7"/><circle cx="236" cy="104" r="9"/><circle cx="214" cy="198" r="7"/><circle cx="300" cy="150" r="8"/>
+          </g>
+          <!-- left: code window -->
+          <g transform="translate(60 206)">
+            <rect width="158" height="70" rx="12" fill="#ffffff" opacity=".92"/>
+            <rect width="158" height="70" rx="12" fill="none" stroke="#bfe3f8" stroke-width="1.5"/>
+            <circle cx="17" cy="15" r="3.5" fill="#f26d6d"/><circle cx="29" cy="15" r="3.5" fill="#f7c14b"/><circle cx="41" cy="15" r="3.5" fill="#39c28a"/>
+            <g stroke="#0b7fc7" stroke-width="4" stroke-linecap="round" fill="none">
+              <path d="M40 36 l-12 11 l12 11"/><path d="M64 36 l12 11 l-12 11"/><path d="M90 33 l-14 28"/>
+            </g>
+            <rect x="104" y="38" width="34" height="6" rx="3" fill="#cfe9fa"/><rect x="104" y="50" width="24" height="6" rx="3" fill="#cfe9fa"/>
+          </g>
+          <!-- left small badge -->
+          <g transform="translate(40 40)">
+            <rect width="112" height="34" rx="17" fill="#ffffff" opacity=".88"/>
+            <circle cx="20" cy="17" r="6" fill="#0b7fc7"/><rect x="34" y="13" width="60" height="8" rx="4" fill="#cfe9fa"/>
+          </g>
+
+          <!-- center: shield + lock -->
+          <circle cx="570" cy="150" r="106" fill="none" stroke="#ffffff" stroke-width="10" opacity=".55"/>
+          <circle cx="570" cy="150" r="106" fill="none" stroke="#3a9ad6" stroke-width="2" stroke-dasharray="6 10" opacity=".65"/>
+          <path d="M570 74 L644 101 V158 C644 201 613 230 570 246 C527 230 496 201 496 158 V101 Z" fill="url(#shieldG)"/>
+          <path d="M570 89 L629 110 V157 C629 192 604 216 570 230 C536 216 511 192 511 157 V110 Z" fill="none" stroke="#bfe6ff" stroke-width="2.5" opacity=".55"/>
+          <path d="M557 149 v-9 a13 13 0 0 1 26 0 v9" fill="none" stroke="#ffffff" stroke-width="6" stroke-linecap="round"/>
+          <rect x="547" y="147" width="46" height="38" rx="7" fill="#ffffff"/>
+          <circle cx="570" cy="163" r="5" fill="#0b6fb3"/><rect x="567.5" y="163" width="5" height="13" rx="2.5" fill="#0b6fb3"/>
+
+          <!-- right: search / verified icon -->
+          <g transform="translate(888 62)">
+            <circle cx="38" cy="38" r="30" fill="#ffffff" opacity=".92"/>
+            <circle cx="38" cy="38" r="30" fill="none" stroke="#0d86c8" stroke-width="6"/>
+            <path d="M60 60 L86 86" stroke="#0d86c8" stroke-width="8" stroke-linecap="round"/>
+            <path d="M25 39 l9 9 l17 -19" fill="none" stroke="#0d86c8" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+          </g>
+          <!-- right: terminal window -->
+          <g transform="translate(912 172)">
+            <rect width="162" height="62" rx="12" fill="#08365c" opacity=".93"/>
+            <circle cx="16" cy="16" r="3.5" fill="#4fd1a5"/><circle cx="28" cy="16" r="3.5" fill="#f7c14b"/><circle cx="40" cy="16" r="3.5" fill="#f26d6d"/>
+            <rect x="16" y="32" width="78" height="6" rx="3" fill="#7fd3ff"/><rect x="16" y="44" width="112" height="6" rx="3" fill="#3d8fbd"/>
+          </g>
+          <!-- right small badge -->
+          <g transform="translate(1024 44)">
+            <rect width="84" height="34" rx="17" fill="#ffffff" opacity=".9"/>
+            <circle cx="20" cy="17" r="6" fill="#2dbd96"/><rect x="34" y="13" width="36" height="8" rx="4" fill="#bfe3f8"/>
+          </g>
+          <!-- circuit accents -->
+          <g stroke="#3a9ad6" stroke-width="2.5" fill="none" opacity=".5" stroke-linecap="round">
+            <path d="M360 66 h58 l20 20 h40"/><circle cx="482" cy="86" r="4" fill="#3a9ad6"/>
+            <path d="M786 214 h-48 l-18 -18 h-34"/><circle cx="682" cy="196" r="4" fill="#3a9ad6"/>
+            <path d="M424 240 h-52"/><circle cx="368" cy="240" r="4" fill="#3a9ad6"/>
+            <path d="M722 56 h42"/><circle cx="768" cy="56" r="4" fill="#3a9ad6"/>
+          </g>
+        </svg>
+      </div>
       <div class="hero-under">
         <div>
-          <span class="eyebrow"><span class="eyebrow-dot"></span> <span id="availability">Open to security learning opportunities</span></span>
-          <h1 id="headline">Web Security, Penetration Testing & Python Projects</h1>
-          <p id="intro" class="lead">I build controlled security labs, investigate vulnerabilities and document evidence-based remediation.</p>
+          <span class="eyebrow"><span class="eyebrow-dot"></span> <span id="availability">Available for Security Audits &amp; WordPress Hardening</span></span>
+          <h1 class="hero-title"><span class="hero-name" id="heroHeadingName">Salahuddin Sarkar</span><span class="hero-tagline" id="headline">Web Security, Penetration Testing &amp; WordPress Hardening</span></h1>
+          <p id="intro" class="lead">I identify vulnerabilities, secure WordPress environments, and deliver evidence-based remediation to protect businesses online.</p>
           <div class="hero-actions">
             <a class="button button-primary" href="#projects">Explore my projects <span aria-hidden="true">↗</span></a>
             <a class="button button-outline" href="#contact">Contact me</a>
           </div>
         </div>
         <aside class="hero-side">
-          <div class="avatar" id="avatar" aria-label="Profile initials">SS</div>
-          <div><strong id="heroName">Salahuddin Sarkar</strong><span id="role">Cybersecurity & Web Security Learner</span><small id="location">Saudi Arabia</small></div>
+          <div class="avatar" id="avatar" aria-label="Profile photo">SS</div>
+          <div><span id="role">Cybersecurity &amp; WordPress Security Specialist | Penetration Testing | Python Developer</span><small id="location">Saudi Arabia</small></div>
         </aside>
       </div>
     </section>
 
     <section class="section container" id="about">
-      <div class="section-heading"><span class="section-index">01 / ABOUT</span><h2>Learning by building. <span>Defending by design.</span></h2></div>
-      <div class="about-layout"><p class="about-text" id="aboutText">I practice ethical web security testing in isolated environments, with a focus on recon, vulnerability verification and secure fixes.</p><div class="about-aside"><span>How I work</span><p>Authorized testing · Reproducible evidence · Clear remediation</p><a id="resumeLink" class="inline-link hidden" href="#" target="_blank" rel="noopener noreferrer">View résumé ↗</a></div></div>
+      <div class="section-heading"><span class="section-index">01 / ABOUT</span><h2>Proactive defense. <span>Verified remediation.</span></h2></div>
+      <div class="about-layout"><p class="about-text" id="aboutText">Proactive Defense. Verified Remediation. I specialize in penetration testing, vulnerability analysis, and securing WordPress websites. Using Kali Linux and industry-standard frameworks, I help clients find security gaps, clean infected sites, and implement lasting fixes before attackers exploit them.</p><div class="about-aside"><span>How I work</span><p>Authorized testing · Reproducible evidence · Clear remediation</p><a id="resumeLink" class="inline-link hidden" href="#" target="_blank" rel="noopener noreferrer">View résumé ↗</a></div></div>
     </section>
 
     <section class="section section-panel" id="skills">
-      <div class="container"><div class="section-heading"><span class="section-index">02 / EXPERTISE</span><h2>Tools & <span>hands-on skills</span></h2></div><div id="skillsGrid" class="skills-grid"></div></div>
+      <div class="container"><div class="section-heading"><span class="section-index">02 / EXPERTISE</span><h2>Tools &amp; <span>hands-on skills</span></h2></div><div id="skillsGrid" class="skills-grid"></div></div>
     </section>
 
     <section class="section container" id="projects">
@@ -60,15 +175,15 @@
     <section class="section section-panel" id="case-studies"><div class="container">
       <div class="section-heading"><span class="section-index">04 / SECURITY LABS</span><h2>From discovery <span>to remediation</span></h2></div>
       <p class="section-lead">Controlled, local educational exercises. Results are scoped to the specific tested applications.</p>
-<div id="caseStudiesGrid" class="case-grid"></div>
+      <div id="caseStudiesGrid" class="case-grid"></div>
       <p class="scope-note">Security note: demonstrations use intentionally vulnerable localhost labs, not production systems.</p>
     </div></section>
 
     <section class="section container" id="contact">
-      <div class="contact-card"><div><span class="section-index">05 / CONTACT</span><h2>Have a project<br/><span>in mind?</span></h2><p>Interested in collaborating on authorized security assessment, a Python tool or a technical project? Get in touch.</p></div><div class="contact-actions"><a class="button button-primary" id="emailLink" href="mailto:ssalahuddin072@gmail.com">Email me ↗</a><a class="button button-outline" id="githubLink" href="https://github.com/ssalahuddin072" target="_blank" rel="noopener noreferrer">GitHub ↗</a><a class="button button-outline hidden" id="linkedinLink" href="#" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a></div></div>
+      <div class="contact-card"><div><span class="section-index">05 / CONTACT</span><h2>Have a project<br/><span>in mind?</span></h2><p>Need a security audit, WordPress hardening or malware cleanup — or want to collaborate on a Python tool or technical project? Get in touch.</p></div><div class="contact-actions"><a class="button button-primary" id="emailLink" href="mailto:ssalahuddin072@gmail.com">Email me ↗</a><a class="button button-outline" id="githubLink" href="https://github.com/ssalahuddin072" target="_blank" rel="noopener noreferrer">GitHub ↗</a><a class="button button-outline hidden" id="linkedinLink" href="#" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a></div></div>
     </section>
   </main>
-  <footer class="footer container"><span>© <span id="year"></span> <span id="footerName">Salahuddin Sarkar</span></span><span>Learn • Protect • Defend</span></footer>
+  <footer class="footer container"><span>© <span id="year"></span> <span id="footerName">Salahuddin Sarkar</span></span><span>Learn · Protect · Defend</span></footer>
   <div id="contentStatus" class="sr-only" aria-live="polite"></div>
   <script src="js/config.js"></script><script src="js/content.js"></script><script src="js/client.js"></script><script defer src="js/site.js"></script>
 </body>
